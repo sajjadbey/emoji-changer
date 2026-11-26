@@ -29,6 +29,25 @@ A terminal user interface (TUI) for switching and managing user-level emoji font
 
 ## Usage
 
+### Run Without Cloning (`curl`)
+
+Run directly in `bash` or `zsh` using process substitution (so `stdin` stays attached to your interactive terminal):
+
+```bash
+python3 <(curl -fsSL https://raw.githubusercontent.com/sajjadbey/emoji-changer/refs/heads/main/emoji-changer.py)
+```
+
+> **Note:** Do not pipe `curl ... | python3`—the script checks that both `stdin` and `stdout` are an interactive TTY and will exit if `stdin` is piped.
+
+Or download the script first (works in any shell and lets you inspect it before running):
+
+```bash
+curl -fsSLO https://raw.githubusercontent.com/sajjadbey/emoji-changer/refs/heads/main/emoji-changer.py
+python3 emoji-changer.py
+```
+
+### Run From a Local Clone
+
 Make the script executable (if it is not already) and run it directly:
 
 ```bash
